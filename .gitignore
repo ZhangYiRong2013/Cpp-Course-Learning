@@ -1,0 +1,16 @@
+# VS Code settings
+.vscode/
+
+# Windows / MSVC build artifacts
+*.exe
+*.pdb
+*.ilk
+*.obj
+
+# CMake build directories
+build/
+cmake-build-debug/
+cmake-build-release/
+
+# VS Code C++ extension cache
+.cache/
